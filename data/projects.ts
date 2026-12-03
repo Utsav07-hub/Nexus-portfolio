@@ -23,7 +23,26 @@ export const projects: Project[] = [
     ],
     githubUrl: "https://github.com/Utsav07-hub/GPT-using-Agentic-AI",
   },
-
+  {
+    title: "Context-Aware Retrieval-Augmented Generation (RAG) System",
+    category: "Generative AI",
+    description:
+      "Built a multi-source RAG platform that lets users upload documents (PDF, DOCX, TXT, Markdown) or YouTube videos and ask context-aware questions. Implemented document ingestion, chunking, semantic embeddings, Chroma vector storage, and source-aware retrieval with citations to generate grounded answers. Developed a FastAPI backend and Next.js frontend with conversational chat and persistent source management.",
+    stack: [
+      "Python",
+      "FastAPI",
+      "Next.js",
+      "TypeScript",
+      "LangChain",
+      "ChromaDB",
+      "Vector Embeddings",
+      "RAG",
+      "LLMs",
+      "Pytest"
+    ],
+    githubUrl: "https://github.com/Utsav07-hub/Context-Aware-Retrieval-Augmented-Generation-RAG-System",
+  },
+  
   {
     title: "Student Dropout Prediction",
     category: "Machine Learning",

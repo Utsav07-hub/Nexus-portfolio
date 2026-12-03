@@ -15,6 +15,6 @@ export const experienceEntries: ExperienceEntry[] = [
     role: "Logistics Head",
     organization: "LFC (Yuvaan), DTU",
     description:
-      "Leading logistics planning and execution for Yuvaan, DTU's student-run fest committee.",
+      "Managing logistics operations for Yuvaan, coordinating with teams, overseeing event planning, and ensuring smooth execution of festival activities.",
   },
 ];

@@ -5,9 +5,8 @@ export interface SkillGroup {
 
 export const skillGroups: SkillGroup[] = [
   { category: "Languages", skills: ["C++", "Python", "JavaScript", "TypeScript", "SQL"] },
-  { category: "Frontend", skills: ["React", "Next.js", "Tailwind CSS", "HTML", "CSS"] },
-  { category: "Backend", skills: ["Node.js", "Express.js"] },
-  { category: "Machine Learning", skills: ["Scikit-learn", "Pandas", "NumPy", "TensorFlow"] },
+  { category: "AI & ML", skills: ["Scikit-learn", "PyTorch", "TensorFlow", "Pandas", "NumPy", "OpenCV", "RAG", "LLMs", "LangChain", "ChromaDB", "Gemini API"] },
+  { category: "Development", skills: ["React", "Next.js", "Tailwind CSS", "Node.js", "Express.js", "FastAPI", "REST APIs"] },
   { category: "Database", skills: ["MySQL", "MongoDB"] },
-  { category: "Tools", skills: ["Git", "Docker", "MLflow", "VS Code"] },
+  { category: "Tools", skills: ["Git", "GitHub", "Docker", "MLflow", "VS Code"] },
 ];
